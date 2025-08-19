@@ -1,0 +1,18 @@
+-- CREATE TABLE SequelizeDB.studentdb (
+-- studentID VARCHAR (50) NOT NULL PRIMARY KEY,
+-- fullName VARCHAR (100) NOT NULL,
+-- Class VARCHAR (20) NOT NULL,
+-- age INT NOT NULL,
+-- sex VARCHAR (20) NOT NULL,
+-- classTeacher VARCHAR (100) NOT NULL
+-- );
+
+-- CREATE TABLE SequelizeDB.studentscore (
+-- ID VARCHAR (50) NOT NULL PRIMARY KEY,
+-- studentID VARCHAR (50) NOT NULL,
+-- punctuality INT NOT NULL,
+-- present BOOLEAN NOT NULL,
+-- absent BOOLEAN NOT NULL,
+-- totalscore INT NOT NULL,
+-- FOREIGN KEY (ID) REFERENCES studentdb(studentID)
+-- );
