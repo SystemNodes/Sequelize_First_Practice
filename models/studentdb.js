@@ -14,7 +14,7 @@ module.exports = (sequelize, DataTypes) => {
     }
   }
 
-  const {v4: uuidv4} = require("uuid")
+  const {v4: uuidv4} = require("uuid");
 
   studentdb.init({
     id: {type: DataTypes.UUID, primaryKey: true, defaultValue: uuidv4},
@@ -22,6 +22,8 @@ module.exports = (sequelize, DataTypes) => {
     Class: DataTypes.STRING,
     age: DataTypes.INTEGER,
     sex: DataTypes.STRING,
+    stateOfOrigin: DataTypes.STRING,
+    nationality: DataTypes.STRING,
     classTeacher: DataTypes.STRING
   }, {
     sequelize,
@@ -29,3 +31,4 @@ module.exports = (sequelize, DataTypes) => {
   });
   return studentdb;
 };
+

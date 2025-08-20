@@ -1,5 +1,11 @@
 const router = require('express').Router();
-const {createStudent, findAll, findOne, updateStudent, deleteStudent} = require("../controllers/userController")
+const {
+    createStudent, 
+    findAll, 
+    findOne, 
+    updateStudent, 
+    deleteStudent
+} = require("../controllers/userController")
 
 router.post("/student", createStudent);
 router.get("/student", findAll);

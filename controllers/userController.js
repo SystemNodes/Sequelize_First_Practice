@@ -53,9 +53,9 @@ exports.findOne = async(req, res) => {
 exports.updateStudent = async (req, res) => {
     try {
         const { id } = req.params;
-        const { fullName, Class, age, sex, classTeacher } = req.body;
+        const { fullName, Class, age, sex, stateOfOrigin, nationality, classTeacher } = req.body;
         const [updated] = await studentdb.update(
-            { fullName, Class, age, sex, classTeacher },
+            { fullName, Class, age, sex, stateOfOrigin, nationality, classTeacher },
             { where: { id } }
         );
 

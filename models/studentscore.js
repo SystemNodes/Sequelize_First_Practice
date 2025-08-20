@@ -12,12 +12,17 @@ module.exports = (sequelize, DataTypes) => {
     static associate(models) {
       // define association here
     }
-  }
+  };
+
+  const {v4: uuidv4} = require("uuid");
+  
   studentscore.init({
+    id: {type: DataTypes.UUID, primaryKey: true, defaultValue: uuidv4},
     punctuality: DataTypes.INTEGER,
     present: DataTypes.BOOLEAN,
     absent: DataTypes.BOOLEAN,
-    totalscore: DataTypes.INTEGER
+    totalscore: DataTypes.INTEGER,
+    studentID: {type: DataTypes.UUID}
   }, {
     sequelize,
     modelName: 'studentscore',
